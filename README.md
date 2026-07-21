@@ -1,2 +1,2 @@
 # software-development
-Testing Jira Automation Rule for SD-5
+Testing Jira Automation Rule for SD-1
