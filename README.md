@@ -1,2 +1,2 @@
 # software-development
-Testing Jira Automation Rule for SD-1
+SD-6 fix broken navigation bar links
