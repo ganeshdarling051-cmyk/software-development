@@ -1,2 +1,2 @@
 # software-development
-Fixed login button alignment issue
+Testing Jira Automation Rule for SD-5
